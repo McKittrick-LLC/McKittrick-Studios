@@ -1,0 +1,39 @@
+name: Suggest an idea
+description: Something you'd like an app or website to do.
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Leave out names, email addresses, account details and any financial figures.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Simple Checkbook
+        - Simple Business Manager
+        - Tallywise
+        - Clashboard
+        - Can They Have It?
+        - Lantern Light Up
+        - Tide Pool Drift
+        - Paper Parade
+        - Sort Shop
+        - AnimeGems
+        - Tarot Card Draw
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: Tell us what you're trying to do and how you do it today.
+    validations:
+      required: true
