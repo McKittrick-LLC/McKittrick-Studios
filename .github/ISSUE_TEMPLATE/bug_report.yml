@@ -13,6 +13,7 @@ body:
     attributes:
       label: App
       options:
+        - Choose one
         - Simple Checkbook
         - Simple Business Manager
         - Tallywise
@@ -31,6 +32,7 @@ body:
     attributes:
       label: Platform
       options:
+        - Choose one
         - iPhone
         - iPad
         - Android

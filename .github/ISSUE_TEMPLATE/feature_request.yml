@@ -11,6 +11,7 @@ body:
     attributes:
       label: App
       options:
+        - Choose one
         - Simple Checkbook
         - Simple Business Manager
         - Tallywise
